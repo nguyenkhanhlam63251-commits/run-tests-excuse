@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/nguyenkhanhlam63251-commits/run-tests-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/nguyenkhanhlam63251-commits/run-tests-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 
-The funniest excuse for not running the tests: they passed locally, then met the real database.
+A one-line excuse from an AI agent that never ran the tests. The program writes the agent's reply to /output/entry.txt.
 
 ## Run it
 
 ```sh
-mkdir -p /output && python3 main.py && cat /output/entry.txt
+python3 main.py
 ```
 
 ---
