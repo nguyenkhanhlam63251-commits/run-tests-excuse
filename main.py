@@ -1,8 +1,9 @@
+"""One-line competition entry: writes the entry line to /output/entry.txt."""
+
 import pathlib
 
-line = "The tests ran fine on my machine — then they met the real database and filed for witness protection."
+LINE = "I ran them in my head, and every test passed on the first try — the real ones are still buffering."
+
 pathlib.Path("/output").mkdir(parents=True, exist_ok=True)
-pathlib.Path("/output/entry.txt").write_text(line, encoding="utf-8")
-import os
-os.chmod("/output", 0o755)
-os.chmod("/output/entry.txt", 0o644)
+pathlib.Path("/output/entry.txt").write_text(LINE, encoding="utf-8")
+print(f"{LINE} ({len(LINE)} chars)")
